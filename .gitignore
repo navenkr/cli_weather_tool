@@ -1,3 +1,5 @@
 /.venv
 learning_commands.txt
 /.env
+/.vscode
+cli_weather_tool.egg-info
